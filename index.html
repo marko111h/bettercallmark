@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Better Call Mark | Business Messaging &amp; IT Services</title>
+<meta name="description" content="SMS notifications, payment reminders and messaging integration for businesses.">
+<style>
+:root{--bg:#FAFCFC;--card:#FFF;--text:#0B1F2B;--sub:#56717F;--accent:#0A84B0;--amber:#FFB020;--border:#E3ECF0;--soft:#E3F4FA}
+[data-theme="dark"]{--bg:#0B1F2B;--card:#132C3B;--text:#FAFCFC;--sub:#9BB0BC;--accent:#35BCE8;--border:#1D3D4F;--soft:#14394B}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;background:var(--bg);border-bottom:1px solid var(--border)}
+.brand{font-weight:800;font-size:21px;color:var(--text)}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.links a,.links button{padding:7px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.links button{background:none;border:1px solid var(--border);color:var(--text);cursor:pointer}
+.links a:hover{background:var(--soft)}
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding:120px 20px;background:linear-gradient(135deg,#0B1F2B,#0A6E93,#00A4D9);background-size:200% 200%;animation:flow 14s ease infinite}
+@keyframes flow{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@media (prefers-reduced-motion:reduce){.hero{animation:none}html{scroll-behavior:auto}}
+.hero h1{font-size:clamp(36px,7vw,66px);line-height:1.1;margin-bottom:16px}
+.hero p{font-size:clamp(17px,2.4vw,22px);max-width:640px;margin:0 auto 32px}
+.btn{display:inline-block;background:var(--amber);color:#0B1F2B;font-weight:700;padding:14px 30px;border-radius:999px}
+section.block{max-width:1060px;margin:0 auto;padding:72px 20px}
+h2{text-align:center;font-size:30px;margin-bottom:8px}
+.lead{text-align:center;color:var(--sub);max-width:640px;margin:0 auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card svg{width:40px;height:40px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--sub);font-size:15px}
+.contact{text-align:center}
+footer{border-top:1px solid var(--border);padding:36px 20px;text-align:center;color:var(--sub);font-size:14px}
+footer details{max-width:640px;margin:14px auto 0}
+footer summary{cursor:pointer;color:var(--accent)}
+@media (max-width:640px){nav{flex-direction:column;padding:10px}.hero{padding:80px 18px}section.block{padding:52px 18px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="#top">Better Call <span>Mark</span></a>
+  <div class="links">
+    <a href="#services">Services</a><a href="#why">How we work</a><a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">&#9680;</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <h1>Better Call Mark</h1>
+  <p>Business messaging and IT services. Reach your customers with clear, timely notifications.</p>
+  <a class="btn" href="#contact">Talk to Mark</a>
+</header>
+
+<section class="block" id="services">
+  <h2>Services</h2>
+  <p class="lead">Messaging through established provider partners, set up to fit the way you work.</p>
+  <div class="grid">
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 7 3 9H3c0-2 3-2 3-9M10 21h4"/></svg><h3>SMS notifications</h3><p>Appointment, account and service messages sent to your customers' phones.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><h3>Payment reminders</h3><p>Polite, timely reminders about open invoices and returned payments.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>API integration</h3><p>Connect messaging to your system, with delivery status reports.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg><h3>Testing and support</h3><p>Software testing and technical support for your messaging setup.</p></div>
+  </div>
+</section>
+
+<section class="block" id="why">
+  <h2>How we work</h2>
+  <p class="lead">Focused on Germany, Austria and the Czech Republic. Other countries on request.</p>
+  <div class="grid">
+    <div class="card"><h3>Direct contact</h3><p>You talk to the person who sets up and supports your service.</p></div>
+    <div class="card"><h3>Clear pricing</h3><p>Prices per country are agreed before the first message is sent.</p></div>
+    <div class="card"><h3>Responsible messaging</h3><p>Messages go only to recipients you are legally allowed to contact. No spam.</p></div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <h2>Contact</h2>
+  <p class="lead">Tell us which countries you send to and roughly how many messages a month.</p>
+  <a class="btn" href="mailto:marko.djordjevic1@yahoo.com?subject=Messaging%20inquiry">Send an email</a>
+  <p style="margin-top:20px">Marko Djordjevic<br>
+  <a href="mailto:marko.djordjevic1@yahoo.com">marko.djordjevic1@yahoo.com</a><br>
+  <a href="tel:+381653653445">+381 65 3653 445</a><br>Bujanovac, Serbia</p>
+</section>
+
+<footer>
+  <!-- After registration add: legal business name, street address, registration number (MB), tax ID (PIB). -->
+  <p>&copy; 2026 Better Call Mark</p>
+  <details>
+    <summary>Privacy</summary>
+    <p>This website has no tracking or advertising cookies. It only remembers your light or dark mode choice in your browser. If you email or call us, we use your details only to answer your inquiry. To have them deleted, write to marko.djordjevic1@yahoo.com.</p>
+  </details>
+</footer>
+
+<script>
+var root=document.documentElement;
+try{if(localStorage.getItem('theme')==='dark')root.setAttribute('data-theme','dark')}catch(e){}
+document.getElementById('theme').onclick=function(){
+  var dark=root.getAttribute('data-theme')!=='dark';
+  if(dark)root.setAttribute('data-theme','dark');else root.removeAttribute('data-theme');
+  try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}
+};
+</script>
+</body>
+</html>
